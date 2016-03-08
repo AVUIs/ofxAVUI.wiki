@@ -1,3 +1,5 @@
+**To do - **
+
 Improvements to the add-on:
 * Horizontal zones
 * Buttons loading sounds
