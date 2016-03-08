@@ -1,5 +1,3 @@
-To-do list for ofxAVUI development!
-
 Improvements to the add-on:
 * Horizontal zones
 * Buttons loading sounds
