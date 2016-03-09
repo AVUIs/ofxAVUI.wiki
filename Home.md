@@ -16,7 +16,7 @@ Connectivity:
 
 Additional examples:
 * iOS example
-* controller
-* instrument
 * port to another platform
 * port to another audio engine
+* controller for another software
+* instrument
